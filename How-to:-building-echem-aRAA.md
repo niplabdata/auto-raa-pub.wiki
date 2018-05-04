@@ -1,4 +1,4 @@
-## Equipment for Single Module Temperature Control:
+## Temperature Control Parts:
 
 ***
 
