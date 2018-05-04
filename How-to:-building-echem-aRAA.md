@@ -1,6 +1,6 @@
 
 ***
-## Equipment for Temperature Control:
+## Parts for Temperature Control:
 
 ### 1. Temperature controller
 [Omega, PLATINUM Series Universal Benchtop Digital Controllers (part # CS8DPT) ](https://www.omega.com/pptst/CS8DPT.html)
@@ -13,6 +13,23 @@ $53.50
 ### 3. Heating mantle
 [Glas-Col, Fabric Round Bottom Mantle, 125 mL (part # 100A O983)](https://www.glascol.com/round-bottom-mantles1)
 $312.00
+***
+## Parts for Peroxide Control:
+
+### 1. Potentiostat
+
+
+
+### 2. Microelectrode
+
+
+***
+## Equipment for Hydrogen Peroxide Measurement and Control:
+
+### 1. Temperature controller
+[Omega, PLATINUM Series Universal Benchtop Digital Controllers (part # CS8DPT) ](https://www.omega.com/pptst/CS8DPT.html)
+$595.00
+
 
 ***
 ## Chemicals:
