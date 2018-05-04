@@ -25,14 +25,6 @@ $250.00
 $357.00
 
 ***
-## Equipment for Hydrogen Peroxide Measurement and Control:
-
-### 1. Temperature controller
-[Omega, PLATINUM Series Universal Benchtop Digital Controllers (part # CS8DPT) ](https://www.omega.com/pptst/CS8DPT.html)
-$595.00
-
-
-***
 ## Chemicals:
 
 ### 1. Hydrogen Peroxide (30%)
