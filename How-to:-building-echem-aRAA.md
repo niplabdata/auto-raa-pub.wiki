@@ -17,8 +17,8 @@ $312.00
 ## Parts for Peroxide Control:
 
 ### 1. Potentiostat
-
-
+[IORodeo, Rodeostat: open source potentiostat](https://iorodeo.com/products/potentiostat-shield)
+$ 250.00
 
 ### 2. Microelectrode
 
