@@ -18,10 +18,11 @@ $312.00
 
 ### 1. Potentiostat
 [IORodeo, Rodeostat: open source potentiostat](https://iorodeo.com/products/potentiostat-shield)
-$ 250.00
+$250.00
 
 ### 2. Microelectrode
-
+[BASi, Microelectrode MPTE platinum - 100 um, (part # MF-2150)](https://www.basinc.com/products/505)
+$357.00
 
 ***
 ## Equipment for Hydrogen Peroxide Measurement and Control:
